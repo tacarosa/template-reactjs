@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+    --font-display: "Manrope", sans-serif;
+    --color-bsb-500: #00aeef;
+    --color-bsb-red-500: #ff0000;
+    /* ... */
+}
+
+@layer base {
+    *,
+    ::after,
+    ::before,
+    ::backdrop,
+    ::file-selector-button {
+        border-color: var(--color-gray-200, currentColor);
+        font-family: var(--font-display);
+    }
+
+    button:not(:disabled),
+    [role="button"]:not(:disabled) {
+        cursor: pointer;
+    }
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    /* Light */
+    @font-face {
+        font-family: "Manrope";
+        src: url(./assets/fonts/Manrope-Light.ttf) format("truetype");
+        font-weight: 300; /* Atau bisa menggunakan 'light' */
+        font-style: normal;
+    }
+
+    /* Regular */
+    @font-face {
+        font-family: "Manrope";
+        src: url(./assets/fonts/Manrope-Regular.ttf) format("truetype");
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    /* Medium */
+    @font-face {
+        font-family: "Manrope";
+        src: url(./assets/fonts/Manrope-Medium.ttf) format("truetype");
+        font-weight: 500; /* Atau bisa menggunakan 'medium' */
+        font-style: normal;
+    }
+
+    /* Semibold */
+    @font-face {
+        font-family: "Manrope";
+        src: url(./assets/fonts/Manrope-SemiBold.ttf) format("truetype");
+        font-weight: 600; /* Atau bisa menggunakan 'semibold' */
+        font-style: normal;
+    }
+
+    /* Bold */
+    @font-face {
+        font-family: "Manrope";
+        src: url(./assets/fonts/Manrope-Bold.ttf) format("truetype");
+        font-weight: bold;
+        font-style: normal;
+    }
+
+    /* ExtraBold */
+    @font-face {
+        font-family: "Manrope";
+        src: url(./assets/fonts/Manrope-ExtraBold.ttf) format("truetype");
+        font-weight: 800;
+        font-style: normal;
+    }
+
+    h1 {
+        @apply text-8xl font-light leading-snug tracking-wide;
+    }
+
+    h2 {
+        @apply text-6xl font-light leading-snug tracking-wide;
+    }
+
+    h3 {
+        @apply text-5xl font-medium leading-normal tracking-wide;
+    }
+
+    h4 {
+        @apply text-4xl font-medium leading-normal tracking-wide;
+    }
+
+    h5 {
+        @apply text-2xl font-medium leading-normal tracking-wide;
+    }
+
+    h6 {
+        @apply text-xl font-medium leading-normal tracking-wide;
+    }
+
+    button {
+        @apply font-semibold tracking-wide;
+    }
+
+    p {
+        @apply text-base font-normal tracking-wide;
+    }
+
+    label {
+        @apply text-sm font-normal tracking-wide;
+    }
+
+    /* Untuk scrollbar horizontal */
+    ::-webkit-scrollbar {
+        width: 10px; /* Lebar scrollbar */
+        height: 10px; /* Tinggi scrollbar */
+    }
+
+    /* Track (area latar belakang scrollbar) */
+    ::-webkit-scrollbar-track {
+        background: #f1f1f1; /* Warna latar belakang scrollbar */
+    }
+
+    /* Thumb (bagian yang dapat digerakkan pada scrollbar) */
+    ::-webkit-scrollbar-thumb {
+        background: #888; /* Warna bagian yang dapat digerakkan */
+        border-radius: 5px; /* Border radius untuk bagian yang dapat digerakkan */
+    }
+
+    /* Menunjukkan efek hover pada thumb */
+    ::-webkit-scrollbar-thumb:hover {
+        background: #555; /* Warna hover pada bagian yang dapat digerakkan */
+    }
+}
